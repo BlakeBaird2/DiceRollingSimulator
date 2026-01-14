@@ -90,7 +90,3 @@ This project fulfills the IS 413 Mission #2 requirements:
 ## Notes
 
 Due to rounding and the inability to print partial asterisks, the total number of asterisks may not equal exactly 100.
-
-## Author
-
-IS 413 Student - Hilton
